@@ -1,0 +1,38 @@
+# PRD: Unlegend Studio Invoice Creator
+
+## 1. App Purpose
+A modern mobile-first web app for recording studios to quickly generate and share professional invoices.
+- **Goal:** Real-time billing during or after sessions.
+- **Key Features:** Invoice generation, PDF export, WhatsApp/Email sharing, local history.
+
+## 2. Branding & UI/UX
+- **Name:** Unlegend Studio Invoice Creator
+- **Studio Name:** Unlegend Studio
+- **Aesthetic:** Dark + Neon accent (Music Studio/Spotify/Ableton style).
+- **Colors:** 
+  - Background: #0B0B0B
+  - Accent: #6C5CE7 (Purple)
+  - Secondary: #00D1FF (Cyan)
+  - Text: White / Light Grey
+- **Components:** Cards, rounded fields, minimal icons.
+
+## 3. Core Features
+### Invoice Creation
+- **Fields:** Client Name, Phone, Email (optional), Invoice # (auto), Date.
+- **Service Table:** Service Type (Recording, Mixing, etc.), Hours/Sessions, Rate, Amount (auto-calculated).
+- **Calculations:** Subtotal, GST (toggle), Discount, Final Total.
+
+### Preview & Export
+- **Live Preview:** Styled like a professional invoice with studio branding.
+- **PDF Generation:** Using jsPDF or similar, named `Unlegend_Studio_Invoice_[InvoiceNumber].pdf`.
+- **Sharing:** Direct links to WhatsApp and Email with pre-filled messages.
+
+### Smart Features
+- **Rate Presets:** Pre-defined costs for common services.
+- **Quick Billing:** One-tap buttons (+1 Hour, +Full Day).
+- **History:** Local storage of past invoices (View, Re-download, Re-share).
+
+## 4. Technical Requirements
+- Mobile-optimized PWA.
+- Offline support via LocalStorage/IndexedDB.
+- High-performance, minimal load times.
